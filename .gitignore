@@ -1,0 +1,17 @@
+/build/
+**/build/
+**/cmake-build-*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/CMakeUserPresets.json
+/.vscode/settings.json
+/.vs/
+*.exe
+*.obj
+*.o
+*.pdb
+
+/.vscode/launch.json
+
+/.vscode/tasks.json
+~$*.docx
